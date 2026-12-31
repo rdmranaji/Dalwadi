@@ -1,5 +1,10 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = { poweredByHeader: false };
+// GitHub Pages serves the site from /Dalwadi. Leave PAGES_BASE_PATH unset on the firm's own domain.
+const nextConfig: NextConfig = {
+  output: "export",
+  basePath: process.env.PAGES_BASE_PATH || "",
+  images: { unoptimized: true },
+};
 
 export default nextConfig;

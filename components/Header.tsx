@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Logo from "./Logo";
 
 const links = [
   ["About", "#about"],
@@ -16,8 +17,11 @@ export default function Header() {
     <header className="header">
       <div className="wrap header-row">
         <a href="#top" className="brand">
-          <span className="brand-name">Dalwadi &amp; Associates</span>
-          <span className="brand-sub">Cost Accountants, Ahmedabad and Vadodara</span>
+          <Logo />
+          <span>
+            <span className="brand-name">Dalwadi &amp; Associates</span>
+            <span className="brand-sub">Cost Accountants, Ahmedabad and Vadodara</span>
+          </span>
         </a>
         <button className="menu-button" type="button" aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen(!open)}>
           {open ? "Close" : "Menu"}

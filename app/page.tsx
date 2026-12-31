@@ -3,6 +3,7 @@ import CostAuditChecker from "@/components/CostAuditChecker";
 import CostBuildUp from "@/components/CostBuildUp";
 import EnquiryForm from "@/components/EnquiryForm";
 import Header from "@/components/Header";
+import Logo from "@/components/Logo";
 import { auditSteps, international, offices, partners, services, site } from "@/lib/site";
 
 const schema = {
@@ -34,6 +35,7 @@ export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+      {!site.live && <p className="draft">Draft for review. Details are not yet approved by the firm.</p>}
       <Header />
       <main id="top">
         <section className="wrap split hero">
@@ -141,7 +143,7 @@ export default function Home() {
       <footer className="footer">
         <div className="wrap">
           <div className="split">
-            <p><strong className="footer-name">{site.name}</strong><br />Cost Accountants<br />Firm Registration No. {site.registrationNo}<br />{offices[0].street}, {offices[0].city} {offices[0].postalCode}</p>
+            <div><Logo /><p><strong className="footer-name">{site.name}</strong><br />Cost Accountants<br />Firm Registration No. {site.registrationNo}<br />{offices[0].street}, {offices[0].city} {offices[0].postalCode}</p></div>
             <nav aria-label="Footer"><a href="#services">Services</a><a href="#international">International</a><a href="#resources">Resources</a><a href="#disclaimer">Disclaimer</a></nav>
           </div>
           <p id="disclaimer" className="disclaimer"><strong>Disclaimer:</strong> The contents or claims in the website issued by the firm are the sole and exclusive responsibility of the firm. The Institute of Cost Accountants of India does not own any responsibility whatsoever for such contents or claims by the firm.</p>

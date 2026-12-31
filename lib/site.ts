@@ -1,3 +1,6 @@
+import ashwin from "@/public/partners/ashwin-dalwadi.jpg";
+import malhar from "@/public/partners/malhar-dalwadi.jpg";
+
 // Firm details in one place. Taken from cmadalwadiasso.com on 31 Dec 2026; the firm must confirm them.
 export const site = {
   name: "Dalwadi & Associates",
@@ -30,10 +33,10 @@ export const offices = [
 ];
 
 export const partners = [
-  { name: "CMA Ashwin G. Dalwadi", qualification: "B.Sc., FCMA", photo: "/partners/ashwin-dalwadi.jpg" },
+  { name: "CMA Ashwin G. Dalwadi", qualification: "B.Sc., FCMA", photo: ashwin },
   { name: "CMA Haren Bhatt", qualification: "B.Com, ACMA", photo: null },
   { name: "CMA Malay Vakil", qualification: "BE (Production), LLB, ACMA", photo: null },
-  { name: "CMA Malhar Dalwadi", qualification: "B.Com, MBA (Finance), FCMA", photo: "/partners/malhar-dalwadi.jpg" },
+  { name: "CMA Malhar Dalwadi", qualification: "B.Com, MBA (Finance), FCMA", photo: malhar },
 ];
 
 export const services = [
