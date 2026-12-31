@@ -6,11 +6,11 @@ import logo from "@/public/logo.png";
 import { site } from "@/lib/site";
 
 const links = [
-  ["About", "/#about"],
+  ["Your stage", "/#stages"],
   ["Services", "/#services"],
-  ["International", "/#international"],
+  ["Partners", "/#about"],
   ["Knowledge bank", "/knowledge-bank/"],
-  ["Careers", "/#contact"],
+  ["International", "/#international"],
   ["Contact", "/#contact"],
 ];
 
