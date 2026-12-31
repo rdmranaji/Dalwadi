@@ -124,3 +124,4 @@ fieldset button[aria-pressed="true"] { border-color: var(--amber); background: v
 .disclaimer { margin-top: 32px; padding-top: 24px; border-top: 1px solid #3b5e50; font-size: 15px; }
 .credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; margin-top: 24px; font-size: 15px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (max-width: 480px) { .header .logo { width: 42px; height: 42px; } .header .brand-name { font-size: 19px; } .header .brand-sub { font-size: 13px; } }
