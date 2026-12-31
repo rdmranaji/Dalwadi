@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import HundredRupees from "@/components/HundredRupees";
 import JsonLd from "@/components/JsonLd";
-import PartnersTable from "@/components/PartnersTable";
+import MeetPartner from "@/components/MeetPartner";
 import StagePath from "@/components/StagePath";
 import { latest } from "@/lib/knowledge";
 import { industries, international, offices, partners, serviceGroups, services, site } from "@/lib/site";
@@ -44,7 +44,7 @@ export default function Home() {
       <Header />
       <main id="top">
         <section className="hero-band">
-          <PartnersTable />
+          <MeetPartner />
           <dl className="wrap facts">
             <div><dt>Firm Registration No.</dt><dd>{site.registrationNo}</dd></div>
             <div><dt>Partnership firm since</dt><dd>{site.founded}</dd></div>
