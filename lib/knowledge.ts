@@ -59,7 +59,7 @@ export const groups: Group[] = [
     docs: [
       d("Companies (Cost Records and Audit) Rules, 2014, consolidated", "Updated 2025", "ICMAI", PD + "Companies_CRAR_2019_Rev.pdf"),
       d("Section 148 of the Companies Act, 2013: cost records and cost audit", "Act of 2013", "Income Tax Department", "https://www.incometaxindia.gov.in/w/section-148-79"),
-      d("Companies Act, 2013, as passed (later amendments not included)", "2013", "Ministry of Corporate Affairs", "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf"),
+      d("Companies Act, 2013: full text by chapter", "Current version", "Ministry of Corporate Affairs", "https://www.mca.gov.in/content/mca/global/en/acts-rules/ebooks/acts.html?act=NTk2MQ=="),
       d("Amendment Rules, 2025: new Forms CRA-2 and CRA-4", "30 May 2025", "ICMAI", PD + "MCA_Amendment_Rules_July_2025.pdf"),
       d("Amendment Rules, 2019: changes for GST in Forms CRA-1 and CRA-3", "15 October 2019", "ICMAI", PD + "CRA_Ammendment_18102019.pdf"),
       d("Amendment Rules, 2016", "14 July 2016", "ICMAI", PD + "Third-Ammendment.pdf"),
@@ -86,7 +86,7 @@ export const groups: Group[] = [
     intro: "Take forms from the Ministry's page each time, because they change.",
     docs: [
       d("Company forms, including CRA-2 and CRA-4", "Current versions", "Ministry of Corporate Affairs", "https://www.mca.gov.in/content/mca/global/en/acts-rules/ebooks/forms.html"),
-      d("Questions and answers on cost records and cost audit", "February 2024", "ICMAI", "https://icmai.in/upload/Technical_Cell/TC_CRA_1602_24.pdf"),
+      d("Questions and answers on cost records and cost audit", "February 2024", "ICMAI", "https://cdn.icmai.in/upload/members/TC_CRA_1602_24.pdf"),
     ],
   },
   {
@@ -111,8 +111,12 @@ export const groups: Group[] = [
     name: "Cost auditing standards",
     intro: "The standards a cost auditor follows.",
     docs: [
-      d("Standards on Cost Auditing 101 to 104", "In force since September 2015", "ICMAI", "https://icmai.in/icmai/caasb/Download_CAAS.php"),
-      d("Questions and answers on Standards 101 to 104", "July 2020", "ICMAI", "https://icmai.in/Home/CAASB_CostAuditing101to104"),
+      d("SCA 101: Planning an audit of cost statements", "Approved September 2015", "ICMAI", "https://cdn.icmai.in/upload/caasb/CAAS-101.pdf"),
+      d("SCA 102: Cost audit documentation", "Approved September 2015", "ICMAI", "https://cdn.icmai.in/upload/caasb/CAAS-102.pdf"),
+      d("SCA 103: Overall objectives of the cost auditor and conduct of the audit", "Approved September 2015", "ICMAI", "https://cdn.icmai.in/upload/caasb/CAAS-103.pdf"),
+      d("SCA 104: Knowledge of business, its processes and the business environment", "Approved September 2015", "ICMAI", "https://cdn.icmai.in/upload/caasb/CAAS-104.pdf"),
+      d("Questions and answers on Standards 101 to 104", "July 2020", "ICMAI", "https://cdn.icmai.in/upload/caasb/FAQs_29072020.pdf"),
+      d("Questions and answers on Standards 101 to 104, second set", "January 2021", "ICMAI", "https://cdn.icmai.in/upload/caasb/FAQs_Cost_Auditing_14_Jan_21.pdf"),
     ],
   },
   {
