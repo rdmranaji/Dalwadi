@@ -2,12 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import CostAuditChecker from "@/components/CostAuditChecker";
 import EnquiryForm from "@/components/EnquiryForm";
+import CutHundred from "@/components/CutHundred";
 import DocList from "@/components/DocList";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import HundredRupees from "@/components/HundredRupees";
 import JsonLd from "@/components/JsonLd";
-import MeetPartner from "@/components/MeetPartner";
 import StagePath from "@/components/StagePath";
 import { latest } from "@/lib/knowledge";
 import { industries, international, offices, partners, serviceGroups, services, site } from "@/lib/site";
@@ -44,23 +43,20 @@ export default function Home() {
       <Header />
       <main id="top">
         <section className="hero-band">
-          <MeetPartner />
+          <div className="wrap hero-cut">
+            <div className="hero-head">
+              <h1>Where does every ₹100 go?</h1>
+              <p className="lead">Dalwadi &amp; Associates are Cost Accountants in Ahmedabad and Vadodara. Choose your business, then drag the cuts to match your own.</p>
+            </div>
+            <CutHundred />
+            <p className="small">The splits are examples, not industry averages.</p>
+          </div>
           <dl className="wrap facts">
             <div><dt>Firm Registration No.</dt><dd>{site.registrationNo}</dd></div>
             <div><dt>Partnership firm since</dt><dd>{site.founded}</dd></div>
             <div><dt>Partners, all Cost Accountants</dt><dd>{partners.length}</dd></div>
             <div><dt>Offices in Gujarat</dt><dd>{offices.map((o) => o.city).join(", ")}</dd></div>
           </dl>
-        </section>
-
-        <section id="hundred" className="white">
-          <div className="wrap block split">
-            <div>
-              <h2>Where does every ₹100 of your sales go?</h2>
-              <p>Choose a business and watch 100 coins sort into costs. Then move the slider to try your own figures.</p>
-            </div>
-            <HundredRupees />
-          </div>
         </section>
 
         <section id="stages" className="wrap block">
