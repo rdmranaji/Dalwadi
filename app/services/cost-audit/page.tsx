@@ -153,7 +153,7 @@ export default function CostAuditPage() {
           </div>
           <div>
             <h2>Sources</h2>
-            <p>Companies (Cost Records and Audit) Rules, 2014, and the <a href="https://icmai.in/upload/Technical_Cell/TC_CRA_1602_24.pdf">ICMAI questions and answers on cost records and audit</a>.</p>
+            <p>Companies (Cost Records and Audit) Rules, 2014, and the <a href="https://icmai.in/upload/Technical_Cell/TC_CRA_1602_24.pdf">ICMAI questions and answers on cost records and audit</a>. Read both in the <Link href="/knowledge-bank/">knowledge bank</Link>.</p>
             <p className="small">Last checked on 31 December 2026. General information, not advice for a particular company.</p>
           </div>
         </section>

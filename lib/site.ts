@@ -75,7 +75,7 @@ export const international = [
   "Virtual assistance",
 ];
 
-// Checked against the ICMAI FAQ of February 2024 and Rule 4 on 31 Dec 2026. A partner must confirm before launch.
+// Checked against the ICMAI FAQ of February 2024 and Rules 4 and 6 on 31 Dec 2026. A partner must confirm before launch.
 export const auditSteps = [
   ["CRA-2", "The company appoints", "The Board appoints the cost auditor and the company files the notice.", "Within 30 days of the Board meeting, and within 180 days of the year starting"],
   ["CRA-1", "Records are kept", "The company keeps cost records through the year in the set format.", "All year"],

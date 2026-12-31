@@ -3,9 +3,11 @@ import Link from "next/link";
 import CostAuditChecker from "@/components/CostAuditChecker";
 import CostBuildUp from "@/components/CostBuildUp";
 import EnquiryForm from "@/components/EnquiryForm";
+import DocList from "@/components/DocList";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
+import { latest } from "@/lib/knowledge";
 import { auditSteps, industries, international, offices, partners, services, site } from "@/lib/site";
 
 const schema = {
@@ -109,15 +111,14 @@ export default function Home() {
         <section id="resources" className="tint">
           <div className="wrap block split">
             <div>
-              <h2>Guides for finance teams</h2>
-              <p>Every guide names the partner who reviewed it and the date it was last checked.</p>
+              <h2>Knowledge bank</h2>
+              <p>Acts, rules, circulars and cost accounting standards in one place, each linked to the official file.</p>
+              <p className="actions"><Link className="button" href="/knowledge-bank/">Open the knowledge bank</Link></p>
             </div>
-            <ul className="lines">
-              <li><a href="#check">Does cost audit apply to you?</a></li>
-              <li>CRA-1 to CRA-4, explained <span className="small">(coming)</span></li>
-              <li>Cost audit due dates <span className="small">(coming)</span></li>
-              <li>List of cost accounting standards <span className="small">(coming)</span></li>
-            </ul>
+            <div>
+              <h3>Latest updates</h3>
+              <DocList docs={latest} />
+            </div>
           </div>
         </section>
 

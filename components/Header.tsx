@@ -9,7 +9,7 @@ const links = [
   ["About", "/#about"],
   ["Services", "/#services"],
   ["International", "/#international"],
-  ["Resources", "/#resources"],
+  ["Knowledge bank", "/knowledge-bank/"],
   ["Careers", "/#contact"],
   ["Contact", "/#contact"],
 ];
