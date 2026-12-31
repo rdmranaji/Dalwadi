@@ -11,7 +11,7 @@ npm run build
 - Live preview: https://rdmranaji.github.io/Dalwadi/ (every push to `main` updates it)
 - Firm details, partners, services and form dates: `lib/site.ts`
 - Cost audit limits: `lib/cost-audit.ts`
-- Partner photos: `public/partners/` (set `photo` in `lib/site.ts`; `null` shows a person icon)
+- Partner photos: `public/partners/`. Firm logo: `public/logo.png`
 
 ## Before launch
 

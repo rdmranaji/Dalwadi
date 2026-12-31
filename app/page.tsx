@@ -3,8 +3,8 @@ import CostAuditChecker from "@/components/CostAuditChecker";
 import CostBuildUp from "@/components/CostBuildUp";
 import EnquiryForm from "@/components/EnquiryForm";
 import Header from "@/components/Header";
-import Logo from "@/components/Logo";
-import { auditSteps, international, offices, partners, services, site } from "@/lib/site";
+import logo from "@/public/logo.png";
+import { auditSteps, industries, international, offices, partners, services, site } from "@/lib/site";
 
 const schema = {
   "@context": "https://schema.org",
@@ -41,7 +41,7 @@ export default function Home() {
         <section className="wrap split hero">
           <div>
             <h1>Cost accountants for cost audit, cost records and GST</h1>
-            <p className="lead">Dalwadi &amp; Associates is a partnership firm of Cost Accountants with offices in Ahmedabad and Vadodara. We work with companies on statutory cost audit, costing systems and indirect tax.</p>
+            <p className="lead">Dalwadi &amp; Associates is a partnership firm of Cost Accountants with offices in Ahmedabad and Vadodara. We work with companies on statutory cost audit, costing systems, pharmaceutical pricing and GST.</p>
             <p className="actions">
               <a className="button" href="#check">Check if cost audit applies</a>
               <a className="button outline" href="#services">See all services</a>
@@ -73,7 +73,7 @@ export default function Home() {
 
         <section className="wrap block split">
           <h2>Industries we have worked in</h2>
-          <p className="industries">Bulk drugs and formulations, cosmetics and toiletries, chemicals, dyes and intermediates, engineering, electrical cables, edible oils, paper, steel tubes, soaps and detergents, industrial gases, electricity, electronics, dry cell batteries, textiles, telecommunication, fertilizer, education and hospitals.</p>
+          <dl className="industries">{industries.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
         </section>
 
         <section className="white">
@@ -90,17 +90,14 @@ export default function Home() {
 
         <section id="about" className="wrap block">
           <h2>The partners</h2>
-          <p>Each engagement is led by a partner, who is your contact from start to finish.</p>
+          <p>Four partners lead the firm&rsquo;s work from Ahmedabad and Vadodara.</p>
           <ul className="partners">
             {partners.map((p) => (
               <li key={p.name}>
-                {p.photo ? (
-                  <Image src={p.photo} alt={p.name} width={320} height={320} />
-                ) : (
-                  <svg role="img" aria-label="Photo to come" viewBox="0 0 200 200"><circle cx="100" cy="80" r="34" /><path d="M34 200c0-42 28-70 66-70s66 28 66 70z" /></svg>
-                )}
+                <Image src={p.photo} alt={p.name} />
                 <h3>{p.name}</h3>
-                <p>{p.qualification}</p>
+                <p className="role">{p.role}. {p.qualification}</p>
+                <p>{p.profile}</p>
               </li>
             ))}
           </ul>
@@ -143,7 +140,7 @@ export default function Home() {
       <footer className="footer">
         <div className="wrap">
           <div className="split">
-            <div><Logo /><p><strong className="footer-name">{site.name}</strong><br />Cost Accountants<br />Firm Registration No. {site.registrationNo}<br />{offices[0].street}, {offices[0].city} {offices[0].postalCode}</p></div>
+            <div><Image className="footer-logo" src={logo} alt="" /><p><strong className="footer-name">{site.name}</strong><br />Cost Accountants<br />Firm Registration No. {site.registrationNo}<br />{offices[0].street}, {offices[0].city} {offices[0].postalCode}</p></div>
             <nav aria-label="Footer"><a href="#services">Services</a><a href="#international">International</a><a href="#resources">Resources</a><a href="#disclaimer">Disclaimer</a></nav>
           </div>
           <p id="disclaimer" className="disclaimer"><strong>Disclaimer:</strong> The contents or claims in the website issued by the firm are the sole and exclusive responsibility of the firm. The Institute of Cost Accountants of India does not own any responsibility whatsoever for such contents or claims by the firm.</p>
