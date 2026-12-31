@@ -95,8 +95,9 @@ export default function Home() {
               <li key={p.name}>
                 <Image src={p.photo} alt={p.name} />
                 <h3>{p.name}</h3>
-                <p className="role">{p.role}. {p.qualification}</p>
-                <p>{p.profile}</p>
+                <p className="role">{p.role}</p>
+                <p className="qualification">{p.qualification}</p>
+                <p className="profile">{p.profile}</p>
               </li>
             ))}
           </ul>
