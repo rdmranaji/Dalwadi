@@ -46,8 +46,9 @@ export const partners = [
     profile: "Leads work in audit, costing systems under ERP, project finance and pharmaceutical pricing. With the firm since 2012. Chairman of the Ahmedabad Chapter, 2021-23." },
 ];
 
-export const services = [
-  ["Cost audit", "Statutory audit of cost records under the Companies Act, 2013"],
+// The third item is the page address, once the page exists.
+export const services: [string, string, string?][] = [
+  ["Cost audit", "Statutory audit of cost records under the Companies Act, 2013", "/services/cost-audit/"],
   ["Cost records", "Setting up and maintaining statutory cost records in the CRA-1 format"],
   ["Internal and inventory audit", "Internal audit, inventory audit and fixed asset verification"],
   ["Certification", "CAS-4, export, DPCO price and local content certificates"],
@@ -74,7 +75,7 @@ export const international = [
   "Virtual assistance",
 ];
 
-// Form dates need a partner's check before launch.
+// Checked against the ICMAI FAQ of February 2024 and Rule 4 on 31 Dec 2026. A partner must confirm before launch.
 export const auditSteps = [
   ["CRA-2", "The company appoints", "The Board appoints the cost auditor and the company files the notice.", "Within 30 days of the Board meeting, and within 180 days of the year starting"],
   ["CRA-1", "Records are kept", "The company keeps cost records through the year in the set format.", "All year"],

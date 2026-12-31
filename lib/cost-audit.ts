@@ -1,5 +1,5 @@
 // Turnover limits in Rs. crore, Companies (Cost Records and Audit) Rules, 2014.
-// A partner must check these before launch.
+// Checked against Rule 4 on 31 Dec 2026. A partner must confirm before launch.
 export type Sector = "regulated" | "non-regulated" | "not-listed";
 
 export const RECORDS_LIMIT = 35;

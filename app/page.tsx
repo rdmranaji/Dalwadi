@@ -1,9 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
 import CostAuditChecker from "@/components/CostAuditChecker";
 import CostBuildUp from "@/components/CostBuildUp";
 import EnquiryForm from "@/components/EnquiryForm";
+import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import logo from "@/public/logo.png";
+import JsonLd from "@/components/JsonLd";
 import { auditSteps, industries, international, offices, partners, services, site } from "@/lib/site";
 
 const schema = {
@@ -34,8 +36,7 @@ const schema = {
 export default function Home() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-      {!site.live && <p className="draft">Draft for review. Details are not yet approved by the firm.</p>}
+      <JsonLd data={schema} />
       <Header />
       <main id="top">
         <section className="wrap split hero">
@@ -56,7 +57,9 @@ export default function Home() {
         <section id="services" className="wrap block">
           <h2>Services in India</h2>
           <ul className="services">
-            {services.map(([name, text]) => <li key={name}><h3>{name}</h3><p>{text}</p></li>)}
+            {services.map(([name, text, href]) => (
+              <li key={name}><h3>{href ? <Link href={href}>{name}</Link> : name}</h3><p>{text}</p></li>
+            ))}
           </ul>
         </section>
 
@@ -137,16 +140,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="footer">
-        <div className="wrap">
-          <div className="split">
-            <div><Image className="footer-logo" src={logo} alt="" /><p><strong className="footer-name">{site.name}</strong><br />Cost Accountants<br />Firm Registration No. {site.registrationNo}<br />{offices[0].street}, {offices[0].city} {offices[0].postalCode}</p></div>
-            <nav aria-label="Footer"><a href="#services">Services</a><a href="#international">International</a><a href="#resources">Resources</a><a href="#disclaimer">Disclaimer</a></nav>
-          </div>
-          <p id="disclaimer" className="disclaimer"><strong>Disclaimer:</strong> The contents or claims in the website issued by the firm are the sole and exclusive responsibility of the firm. The Institute of Cost Accountants of India does not own any responsibility whatsoever for such contents or claims by the firm.</p>
-          <div className="credit"><p>© 2026 {site.name}</p><p>Website designed and developed by <a href="https://globalwebguru.com">Global Web Guru</a></p></div>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }
