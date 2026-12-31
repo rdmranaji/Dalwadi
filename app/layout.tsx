@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/hanken-grotesk";
+import "@fontsource-variable/anek-gujarati";
+import "@fontsource-variable/anek-devanagari";
 import "./globals.css";
 import { site } from "@/lib/site";
 

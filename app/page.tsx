@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import HundredRupees from "@/components/HundredRupees";
 import JsonLd from "@/components/JsonLd";
+import PartnersTable from "@/components/PartnersTable";
 import StagePath from "@/components/StagePath";
 import { latest } from "@/lib/knowledge";
 import { industries, international, offices, partners, serviceGroups, services, site } from "@/lib/site";
@@ -43,23 +44,23 @@ export default function Home() {
       <Header />
       <main id="top">
         <section className="hero-band">
-          <div className="wrap split hero">
-            <div>
-              <h1>Know where every ₹100 goes</h1>
-              <p className="lead">Dalwadi &amp; Associates are Cost Accountants in Ahmedabad and Vadodara. We help Indian companies find the true cost of what they make and sell, and meet cost audit and GST rules.</p>
-              <p className="actions">
-                <a className="button" href="#contact">Talk to a partner</a>
-                <a className="button outline" href="#check">Check if cost audit applies</a>
-              </p>
-            </div>
-            <HundredRupees />
-          </div>
+          <PartnersTable />
           <dl className="wrap facts">
             <div><dt>Firm Registration No.</dt><dd>{site.registrationNo}</dd></div>
             <div><dt>Partnership firm since</dt><dd>{site.founded}</dd></div>
             <div><dt>Partners, all Cost Accountants</dt><dd>{partners.length}</dd></div>
             <div><dt>Offices in Gujarat</dt><dd>{offices.map((o) => o.city).join(", ")}</dd></div>
           </dl>
+        </section>
+
+        <section id="hundred" className="white">
+          <div className="wrap block split">
+            <div>
+              <h2>Where does every ₹100 of your sales go?</h2>
+              <p>Choose a business and watch 100 coins sort into costs. Then move the slider to try your own figures.</p>
+            </div>
+            <HundredRupees />
+          </div>
         </section>
 
         <section id="stages" className="wrap block">

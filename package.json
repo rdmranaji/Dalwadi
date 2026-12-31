@@ -7,6 +7,8 @@
     "build": "next build"
   },
   "dependencies": {
+    "@fontsource-variable/anek-devanagari": "^6.0.0",
+    "@fontsource-variable/anek-gujarati": "^6.0.0",
     "@fontsource-variable/bricolage-grotesque": "^6.0.3",
     "@fontsource-variable/hanken-grotesk": "^6.0.2",
     "next": "^16.5.3",
